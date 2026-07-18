@@ -155,6 +155,7 @@ Contributions welcome. Add links through pull requests or create an issue to sta
 - [Sleep Cycle](https://www.sleepcycle.com/) - Intelligent alarm clock and sleep tracker (iOS & Android).
 - [Pillow](https://neybox.com/pillow/) - Track your sleep from your Apple Watch or iPhone (iOS). 
 - [AutoSleep](http://autosleep.tantsissa.com/) - Automatically tracks your sleep via your Apple Watch (iOS).
+- [CPAP Clarity](https://cpapclarity.com) - Reads and explains your CPAP, oximeter, and wearable data entirely in the browser, no upload or account.
 
 ### Tally
 - [Nomie](http://nomie.io/) - Privately track events in your life (iOS & Android).
